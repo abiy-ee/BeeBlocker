@@ -28,9 +28,7 @@ BeeBlocker Security is a browser extension that reduces ads, trackers and unwant
  
 ### Popup and settings
  
-<p align="center">
-  <img src="preview_beebloker.png" alt="BeeBlocker popup and settings page" width="100%">
-</p>
+<img src="preview.png" alt="BeeBlocker popup and settings page" width="100%">
  
 ### Floating panel
  
