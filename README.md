@@ -60,16 +60,14 @@ See block counts, pause protection, hide an element or open Picture-in-Picture w
 
 ## Installation
 
-Download and extract the package for your browser, then:
+BeeBlocker is being published to the official extension stores. Once approved, you can install it in one click.
 
-| Browser | Steps |
-|---|---|
-| **Firefox** | Open `about:debugging#/runtime/this-firefox`, choose **Load Temporary Add-on**, select `manifest.json` |
-| **Edge** | Open `edge://extensions`, turn on **Developer mode**, choose **Load unpacked** |
-| **Chrome** | Open `chrome://extensions`, turn on **Developer mode**, choose **Load unpacked** |
+| Browser | Store | Status |
+|---|---|---|
+| **Firefox** | Firefox Add-ons | ⏳ In review |
+| **Microsoft Edge** | Edge Add-ons | ⏳ In review |
 
-Refresh any open tabs afterwards.
-
+After installing, refresh any tabs that are already open.
 ## Privacy and permissions
 
 Read the full **[Privacy Policy](https://abiy-ee.github.io/BeeBlocker/privacy)**.
