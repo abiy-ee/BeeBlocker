@@ -92,5 +92,5 @@ Open an **Issue** with the site address, what you clicked and your browser versi
  
 ---
  
-<p align="center"><sub>BeeBlocker Security · Developed by Abi Devangga A.P</sub></p>
+<p align="center"><sub>BeeBlocker Security · Developed by Abi Devangga </sub></p>
  
